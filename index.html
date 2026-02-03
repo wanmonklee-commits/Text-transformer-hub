@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free online text tool to convert case, remove emojis, generate leetspeak, fix spacing, and clean text. Fast, private, and secure text transformer.">
+    <meta name="keywords" content="text converter, uppercase, lowercase, leetspeak, emoji remover, whitespace fixer, word counter">
+    <meta name="theme-color" content="#2563eb">
+    <title>Text Transformer Hub | Convert, Clean & Optimize Text</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="app-header">
+        <div class="container">
+            <h1>Text Transformer Hub</h1>
+            <p>Secure, client-side text manipulation utility.</p>
+        </div>
+    </header>
+
+    <main class="container app-grid">
+        <section class="panel input-panel">
+            <div class="panel-header">
+                <label for="input-text">Input Text</label>
+                <button id="clear-btn" class="btn-text" aria-label="Clear input">Clear</button>
+            </div>
+            <textarea id="input-text" placeholder="Paste your text here to begin..." spellcheck="false"></textarea>
+            <div class="stats-bar">
+                <span id="char-count">0 Chars</span>
+                <span class="divider">|</span>
+                <span id="word-count">0 Words</span>
+            </div>
+        </section>
+
+        <section class="panel controls-panel">
+            <div class="panel-header">
+                <h2>Transformations</h2>
+            </div>
+            <div class="button-grid" id="action-container">
+                <button data-action="uppercase" class="btn">UPPERCASE</button>
+                <button data-action="lowercase" class="btn">lowercase</button>
+                
+                <button data-action="leetspeak" class="btn">L33t Sp34k</button>
+                <button data-action="fancy" class="btn">Fancy Text</button>
+                
+                <button data-action="removeEmojis" class="btn">Remove Emojis 🚫</button>
+                <button data-action="removeInvisible" class="btn">Remove Invisible</button>
+                <button data-action="fixSpacing" class="btn">Fix Spacing</button>
+            </div>
+        </section>
+
+        <section class="panel output-panel">
+            <div class="panel-header">
+                <label for="output-text">Result</label>
+                <button id="copy-btn" class="btn-primary" aria-label="Copy output to clipboard">Copy Output</button>
+            </div>
+            <textarea id="output-text" placeholder="Transformation result will appear here..." readonly></textarea>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <div class="container">
+            <p>&copy; Text Transformer Hub. processed locally in your browser.</p>
+        </div>
+    </footer>
+</body>
+</html>
